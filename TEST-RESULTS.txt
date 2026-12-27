@@ -1,0 +1,13 @@
+test_entropy (__main__.TestComplete.test_entropy) ... ok
+test_parse_hq_damaged (__main__.TestComplete.test_parse_hq_damaged) ... ok
+test_parse_hq_ok (__main__.TestComplete.test_parse_hq_ok) ... ok
+test_registered_domain (__main__.TestComplete.test_registered_domain) ... ok
+test_host_at (__main__.TestYours.test_host_at) ... ok
+test_normalise (__main__.TestYours.test_normalise) ... ok
+test_parse_depot_damaged (__main__.TestYours.test_parse_depot_damaged) ... ok
+test_parse_depot_ok (__main__.TestYours.test_parse_depot_ok) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.006s
+
+OK

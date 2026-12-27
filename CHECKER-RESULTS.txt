@@ -1,0 +1,20 @@
+PASS  findings.csv header is exactly: finding_id,hypothesis,verdict,hostname,domain,first_seen_ist,last_seen_ist,query_count,key_metric,evidence
+PASS  every row has 10 columns
+PASS  finding_id values look like H-01 and are unique
+PASS  hypothesis is H1, H2, H3 or H4
+PASS  every hypothesis has at least one row
+PASS  verdict is malicious, benign or needs_follow_up
+PASS  at least four benign rows (you have 4)
+PASS  every hostname is in assets.csv (or a pattern/ALL that matches one)
+PASS  domain is a registered domain such as fastcdn.example
+PASS  first/last seen are YYYY-MM-DD HH:MM:SS, inside the hunt window, first <= last
+PASS  query_count is a whole number above 0
+PASS  key_metric looks like name=value
+PASS  every row has evidence (20+ characters)
+PASS  blocklist.txt has domains (73)
+PASS  blocklist lines are lower-case registered domains ending in .example, no wildcards
+PASS  blocklist has no duplicates
+PASS  blocklist does not block a company or known-vendor domain
+PASS  every blocked domain appears in the logs
+
+18 PASS, 0 FAIL

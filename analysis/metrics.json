@@ -1,0 +1,66 @@
+{
+  "window_ist": "2026-11-16 00:00 through 2026-11-22 23:59:59",
+  "records_in_window": 120605,
+  "unmapped_records": 0,
+  "source_audit": {
+    "logs/dns-hq.jsonl.gz": {
+      "valid_unique": 82834,
+      "damaged": 3,
+      "exact_duplicates_removed": 0
+    },
+    "logs/dns-depots.log.gz": {
+      "valid_unique": 37771,
+      "damaged": 2,
+      "exact_duplicates_removed": 57
+    }
+  },
+  "h1_candidates": [
+    {
+      "hostname": "BGM-CTR-02",
+      "domain": "cdn-mirror-sync.example",
+      "queries": 1562,
+      "median_gap_s": 297.108
+    }
+  ],
+  "h2_daily_bursts": [
+    {
+      "date": "2026-11-19",
+      "resolved_domain": "bzd4oepvbncride.example",
+      "resolved_queries": 25,
+      "random_nx_domains": 22
+    },
+    {
+      "date": "2026-11-20",
+      "resolved_domain": "vxecauqwrzert.example",
+      "resolved_queries": 27,
+      "random_nx_domains": 30
+    },
+    {
+      "date": "2026-11-21",
+      "resolved_domain": "ijskfrgluefp.example",
+      "resolved_queries": 13,
+      "random_nx_domains": 15
+    }
+  ],
+  "h3": {
+    "hostname": "HQ-SRV-RPT01",
+    "txt_queries": 1062,
+    "first_ist": "2026-11-21 01:12:03",
+    "last_ist": "2026-11-21 02:35:17",
+    "filename_marker": "bookings_nov2026.csv",
+    "chunk_count": 1038,
+    "bytes": 72657,
+    "csv_rows_including_header": 1201,
+    "data_rows": 1200,
+    "end_marker": "01038"
+  },
+  "h4": {
+    "hostname": "HQ-LT-ACC07",
+    "domain": "invoice-viewer-pro.example",
+    "queries": 2,
+    "first_ist": "2026-11-19 09:58:14",
+    "last_ist": "2026-11-19 09:58:14"
+  },
+  "blocklist_domains": 73,
+  "findings_rows": 10
+}
